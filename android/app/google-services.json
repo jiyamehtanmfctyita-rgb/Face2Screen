@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "772894782124",
+    "project_id": "face2screen-27028",
+    "storage_bucket": "face2screen-27028.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:772894782124:android:8e3d410dddf9292877a509",
+        "android_client_info": {
+          "package_name": "com.example.face2screen"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "772894782124-0ih8bl3hu90thpu6f35vblnmqmkefiup.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-DijYOBUNPoj6Bnaooy6PTidAwe07faw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "772894782124-0ih8bl3hu90thpu6f35vblnmqmkefiup.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "772894782124-7b9q9ov8qopi7vbe2j0j59750lfccrr0.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.face2screen.face2screen"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:772894782124:android:2f8d5ddf3823f11477a509",
+        "android_client_info": {
+          "package_name": "com.face2screen.face2screen"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "772894782124-0ih8bl3hu90thpu6f35vblnmqmkefiup.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-DijYOBUNPoj6Bnaooy6PTidAwe07faw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "772894782124-0ih8bl3hu90thpu6f35vblnmqmkefiup.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "772894782124-7b9q9ov8qopi7vbe2j0j59750lfccrr0.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.face2screen.face2screen"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
